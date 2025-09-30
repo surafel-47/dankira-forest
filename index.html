@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="./assets/logo.png" />
+  <title>
+   Dankira Forest</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="dust.css">
+</head>
+
+<body>
+  <div>
+    <div class="muteBtn">🔊</div>
+  <div class="scoreHeaderDiv">
+    <div class="title">Dankira Forest </div>
+    <div class="highestScore"></div>
+    <div id="livesDisplay"></div>
+    <div id="scoreDisplay" style="color: white;">Score: 0</div>
+  </div>
+  <!-- <div class="furthestBackground"></div> -->
+  <div class="playAreaContainer">
+    <div class="parallax-container blurred-div">
+      <div class="parallax-layer" id="layer1"></div>
+      <div class="parallax-layer" id="layer2"></div>
+      <div class="parallax-layer" id="layer3"></div>
+    </div>
+
+    <div class="dustParticles">
+      <div id="nc-main" class=" nc-main bg-cover bg-cc">
+
+        <div class="full-wh">
+          <!-- STAR ANIMATION -->
+          <div class="bg-animation">
+            <div id='stars'></div>
+            <div id='stars2'></div>
+            <div id='stars3'></div>
+            <div id='stars4'></div>
+          </div><!-- / STAR ANIMATION -->
+        </div>
+      </div>
+    </div>
+
+
+
+    <div class="shootablePlayAreaContainer">
+      <div class="arrowMarker">+</div>
+    </div>
+    <!-- Joystick Container -->
+    <div id="joystick-container">
+
+      <div id="joystick"></div>
+    </div>
+    <!-- Display X and Y Values -->
+    <div id="output">
+      <p>X: <span id="x-value">0</span></p>
+      <p>Y: <span id="y-value">0</span></p>
+    </div>
+  </div>
+
+
+
+  <div class="gameOverDiv">
+    <div class="logo"><img src="./assets/logo.png" alt="" /></div>
+    <br />
+    <br />
+    <div class="gameOver">Game OVer</div>
+    <div class="yourScore"></div>
+    <br />
+    <div class="restart">Press 'R' to try again</div>
+  </div>
+
+
+  <script src="./lib/JQuery.js"></script>
+  <script src="./lib/Lottie.js"></script>
+  <script src="index.js">
+  </script>
+  </div>
+  <div style="position:absolute; bottom:0; z-index:2000; width:100%; background:#111; color:#eee; text-align:center; padding:20px 10px; font-family:Arial, sans-serif; font-size:14px; border-top:2px solid #444;">
+  <span>🎮 Surafel Zewdu | </span>
+  <a href="https://github.com/surafel-47" target="_blank" style="color:#4fc3f7; text-decoration:none; margin:0 12px; font-weight:bold;">
+    🐙 GitHub
+  </a> |
+  <a href="https://surafel-zewdu.vercel.app/" target="_blank" style="color:#4fc3f7; text-decoration:none; margin:0 12px; font-weight:bold;">
+    🌐 Portfolio
+  </a>
+</div>
+
+</body>
+<script></script>
+
+</html>
